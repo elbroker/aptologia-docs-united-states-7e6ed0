@@ -1,0 +1,14 @@
+# Apartments for Rent in Tulsa, OK by Neighborhood: 9 Areas
+
+> Tulsa has 9 neighborhoods with 5 or more rentals today, 99 in all. The typical rent goes from $1,187 in West Tulsa to $2,500 in The Heights.
+
+## Key figures
+
+1. Which Tulsa neighborhoods have the most rentals? Kendall-Whittier (29), The Heights (23), Turner Park (8).
+2. Tulsa has 9 neighborhoods with 5 or more rentals today, 99 in all. The typical rent goes from $1,187 in West Tulsa to $2,500 in The Heights.
+3. What is the cheapest neighborhood in Tulsa to rent? West Tulsa ($1,187), Turner Park ($1,188), Owen Park ($1,200), by the median of what is listed in December 2026.
+4. What is the most expensive neighborhood in Tulsa? The Heights ($2,500), Blue Dome District ($1,786), East Village ($1,400).
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/tulsa-ok/neighborhoods](https://www.aptologia.com/us/rent/tulsa-ok/neighborhoods)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
