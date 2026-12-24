@@ -1,0 +1,14 @@
+# Baltimore County, MD ZIP Codes: Map and List of All 44
+
+> Baltimore County has 44 ZIP codes, from 21013 to 21286. The one with the most people is 21234, with 66,334. The lowest typical rent is in 21087, at $721.
+
+## At a glance
+
+1. Baltimore County has 44 ZIP codes, from 21013 to 21286. The one with the most people is 21234, with 66,334. The lowest typical rent is in 21087, at $721.
+2. What is the ZIP code for Baltimore County, MD? It depends on the address: there are 44. The ones with the most people are 21234, 21117, 21222.
+3. Which ZIP code in Baltimore County has the highest income? 21131, where the typical household earns $197,619 a year.
+4. Which ZIP codes in Baltimore County have the cheapest rent? 21087 ($721), 21013 ($1,183), 21162 ($1,203).
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/baltimore-county-md](https://www.aptologia.com/us/zip-codes/baltimore-county-md)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
